@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090611"><meta name="description" content="HG SHOPPING — loja gamer de mods, acessórios e produtos digitais.">
+<title>HG SHOPPING | Loja Gamer</title>
+<style>
+:root{--bg:#090611;--panel:#151020;--panel2:#1c142b;--purple:#9b5cff;--pink:#d34cff;--muted:#b9afc9;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#35145a 0,transparent 38%),var(--bg);color:var(--white);font-family:Inter,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#0b0712eF;border-bottom:1px solid #ffffff16;backdrop-filter:blur(14px)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-size:25px;font-weight:900;letter-spacing:1px}.brand b{color:var(--purple);text-shadow:0 0 20px #9b5cff88}
+nav{display:flex;gap:24px;color:#d7cce6;font-size:14px}.cart{border:1px solid #8f50e8;padding:11px 16px;border-radius:12px;background:#8b43d51c;font-weight:700}
+.hero{padding:76px 0 62px;display:grid;grid-template-columns:1.15fr .85fr;gap:35px;align-items:center}.eyebrow{color:#c99aff;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:800}
+h1{font-size:clamp(42px,6vw,70px);line-height:1.02;margin:16px 0}.gradient{background:linear-gradient(90deg,#fff,#c99aff 55%,#9b5cff);background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:17px;line-height:1.7;max-width:570px}.actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}.btn{border:0;border-radius:12px;padding:14px 20px;font-weight:800;cursor:pointer}.primary{background:linear-gradient(110deg,#7c35d4,#bd58ff);color:white;box-shadow:0 8px 30px #9b5cff3d}.secondary{background:#ffffff0b;color:#fff;border:1px solid #ffffff25}
+.hero-art{min-height:310px;border:1px solid #a45cff55;border-radius:28px;background:linear-gradient(145deg,#27113f,#100b1c 65%);display:grid;place-items:center;box-shadow:0 20px 80px #8b36db22;position:relative;overflow:hidden}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #c77aff44;border-radius:50%;width:260px;height:260px}.hero-art:after{width:340px;height:340px}
+.logo-mark{font-size:74px;font-weight:1000;letter-spacing:-6px;text-shadow:0 0 35px #ad65ff;z-index:1}.logo-mark span{color:#bd73ff}
+section{padding:32px 0 64px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:24px}h2{font-size:30px;margin:0 0 8px}.sub{color:var(--muted);margin:0}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.category{background:linear-gradient(145deg,#21152f,#120d1c);border:1px solid #ffffff12;border-radius:16px;padding:20px}.category strong{display:block;margin:9px 0 4px}.category small{color:var(--muted)}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product{background:var(--panel);border:1px solid #ffffff13;border-radius:18px;overflow:hidden}.product-art{height:155px;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#6533a2,#21132f 62%,#151020);font-size:48px}.product-body{padding:18px}.tag{font-size:11px;color:#d5b5ff;background:#8e4bd522;border:1px solid #a65bff44;padding:5px 9px;border-radius:20px}.product h3{margin:14px 0 7px;font-size:18px}.product p{color:var(--muted);font-size:13px;line-height:1.5;min-height:38px}.price-row{display:flex;justify-content:space-between;align-items:center;margin-top:16px}.price{font-size:20px;font-weight:900}.add{background:#8d43d9;color:#fff;border:0;border-radius:10px;padding:10px 13px;font-weight:800;cursor:pointer}
+.notice{background:#171020;border:1px solid #ffffff18;border-radius:16px;padding:18px;color:var(--muted);line-height:1.6}
+footer{border-top:1px solid #ffffff16;padding:30px 0;color:#a99db9;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.toast{position:fixed;bottom:20px;right:20px;background:#28163b;border:1px solid #a65bff;padding:13px 17px;border-radius:12px;display:none;z-index:10}
+@media(max-width:760px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:48px}.hero-art{min-height:230px}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#"><b>HG</b> SHOPPING</a><nav><a href="#categorias">Categorias</a><a href="#produtos">Produtos</a><a href="#sobre">Sobre</a></nav><a class="cart" href="#produtos">🛒 Sacola <span id="count">0</span></a></div></header>
+<main>
+<div class="wrap hero"><div><div class="eyebrow">Seu universo gamer começa aqui</div><h1>Equipamentos e conteúdo para <span class="gradient">subir de nível.</span></h1><p class="lead">Descubra mods, acessórios e produtos digitais selecionados para sua experiência gamer. Uma loja feita por quem curte games.</p><div class="actions"><a class="btn primary" href="#produtos">Explorar produtos</a><a class="btn secondary" href="#categorias">Ver categorias</a></div></div><div class="hero-art"><div class="logo-mark">HG<span>.</span></div></div></div>
+<section class="wrap" id="categorias"><div class="section-head"><div><div class="eyebrow">Explore a loja</div><h2>Categorias</h2><p class="sub">Encontre o que procura com facilidade.</p></div></div><div class="categories">
+<div class="category">🎮<strong>Games & Mods</strong><small>Conteúdo e personalização</small></div><div class="category">🚗<strong>Mods de veículos</strong><small>Personalize sua experiência</small></div><div class="category">🧥<strong>Roupas & Skins</strong><small>Estilo para seus jogos</small></div><div class="category">🎧<strong>Acessórios</strong><small>Itens para seu setup</small></div>
+</div></section>
+<section class="wrap" id="produtos"><div class="section-head"><div><div class="eyebrow">Seleção HG</div><h2>Produtos em destaque</h2><p class="sub">Demonstração visual — produtos e preços serão configurados no painel.</p></div></div><div class="products">
+<article class="product"><div class="product-art">🚘</div><div class="product-body"><span class="tag">MODS</span><h3>Pacote de veículos</h3><p>Personalização visual para jogos compatíveis. Consulte compatibilidade antes da compra.</p><div class="price-row"><span class="price">A definir</span><button class="add" onclick="add()">Tenho interesse</button></div></div></article>
+<article class="product"><div class="product-art">🧥</div><div class="product-body"><span class="tag">PERSONALIZAÇÃO</span><h3>Pacote de roupas</h3><p>Itens cosméticos e opções de estilo para jogos compatíveis.</p><div class="price-row"><span class="price">A definir</span><button class="add" onclick="add()">Tenho interesse</button></div></div></article>
+<article class="product"><div class="product-art">🎮</div><div class="product-body"><span class="tag">ACESSÓRIOS</span><h3>Acessórios gamer</h3><p>Produtos para completar seu espaço e sua experiência de jogo.</p><div class="price-row"><span class="price">A definir</span><button class="add" onclick="add()">Tenho interesse</button></div></div></article>
+</div></section>
+<section class="wrap" id="sobre"><div class="notice"><strong style="color:white">HG SHOPPING</strong><br>Loja independente. Os produtos exibidos nesta versão são demonstrativos e ainda não estão à venda. Nenhum pagamento é processado nesta página. Mods devem respeitar as regras dos jogos e os direitos de seus criadores.</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> HG SHOPPING. Todos os direitos reservados.</span><span>Atendimento e informações: em breve</span></div></footer><div class="toast" id="toast">Interesse registrado nesta demonstração.</div>
+<script>
+let count=0;function add(){count++;document.getElementById('count').textContent=count;const t=document.getElementById('toast');t.style.display='block';setTimeout(()=>t.style.display='none',2200)}document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
